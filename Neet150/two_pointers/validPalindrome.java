@@ -1,3 +1,5 @@
+package two_pointers;
+
 public class validPalindrome {
     static boolean isPalindrome(String s) {
         // String new_s = s.replaceAll("\\s+", "");

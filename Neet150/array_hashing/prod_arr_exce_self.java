@@ -1,3 +1,5 @@
+package array_hashing;
+
 public class prod_arr_exce_self {
     static int[] productExceptSelf(int[] nums) {
         int[] result = new int[nums.length];
